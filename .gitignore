@@ -1,0 +1,26 @@
+# ── OS 메타데이터 ──
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+# Windows
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+# Linux
+*~
+
+# ── Obsidian 기기별 로컬 상태 (기기 간 충돌 방지) ──
+# 열린 탭/패널 레이아웃 등 로컬 워크스페이스 상태
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+# 캐시 및 휴지통
+.obsidian/cache
+.trash/
+
+# ── obsidian-git 플러그인 로컬 설정 ──
+# 원격 저장소 자격증명(토큰 등)이 저장될 수 있어 커밋 금지
+.obsidian/plugins/obsidian-git/data.json

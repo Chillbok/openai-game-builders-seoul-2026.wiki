@@ -1,0 +1,22 @@
+{
+  "promptDelete": false,
+  "strictLineBreaks": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "Notes",
+  "alwaysUpdateLinks": true,
+  "defaultViewMode": "preview",
+  "pdfExportSettings": {
+    "includeName": true,
+    "pageSize": "A4",
+    "landscape": false,
+    "margin": "1",
+    "downscalePercent": 100
+  },
+  "attachmentFolderPath": "Assets",
+  "vimMode": false,
+  "showInlineTitle": true,
+  "openBehavior": "file:오픈AI-게임-빌더스-2026-기획서-MOC.md",
+  "showLineNumber": true,
+  "useMarkdownLinks": true,
+  "showUnsupportedFiles": true
+}
