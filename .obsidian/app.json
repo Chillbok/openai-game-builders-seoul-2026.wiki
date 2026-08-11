@@ -17,6 +17,7 @@
   "showInlineTitle": true,
   "openBehavior": "file:Home.md",
   "showLineNumber": true,
-  "useMarkdownLinks": true,
-  "showUnsupportedFiles": true
+  "useMarkdownLinks": false,
+  "showUnsupportedFiles": true,
+  "newLinkFormat": "shortest"
 }
