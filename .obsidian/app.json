@@ -13,11 +13,11 @@
     "downscalePercent": 100
   },
   "attachmentFolderPath": "Assets",
-  "vimMode": false,
+  "vimMode": true,
   "showInlineTitle": true,
   "openBehavior": "file:Home.md",
   "showLineNumber": true,
-  "useMarkdownLinks": false,
+  "useMarkdownLinks": true,
   "showUnsupportedFiles": true,
-  "newLinkFormat": "shortest"
+  "newLinkFormat": "relative"
 }
