@@ -1,6 +1,6 @@
 {
   "promptDelete": false,
-  "strictLineBreaks": true,
+  "strictLineBreaks": false,
   "newFileLocation": "folder",
   "newFileFolderPath": "Notes",
   "alwaysUpdateLinks": true,
@@ -17,7 +17,7 @@
   "showInlineTitle": true,
   "openBehavior": "file:Home.md",
   "showLineNumber": true,
-  "useMarkdownLinks": true,
+  "useMarkdownLinks": false,
   "showUnsupportedFiles": true,
-  "newLinkFormat": "relative"
+  "newLinkFormat": "shortest"
 }
