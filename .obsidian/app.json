@@ -1,6 +1,6 @@
 {
   "promptDelete": false,
-  "strictLineBreaks": false,
+  "strictLineBreaks": true,
   "newFileLocation": "folder",
   "newFileFolderPath": "Notes",
   "alwaysUpdateLinks": true,
